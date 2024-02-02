@@ -1,7 +1,7 @@
 # Gridded observational products
 
 
-Some key publicly available gridded datasets are listed below. For WWA internal data availability check [[here]].
+Some key publicly available gridded datasets are listed below. For WWA internal data availability check [[here|WWA internal data availability]].
 
 Many of these datasets (indicated with * in the tables below) are available on [KNMI's Climate Explorer](https://climexp.knmi.nl/start.cgi?id=someone@somewhere), where they can be analysed interactively and downloaded (although sometimes at lower resolution)
 
