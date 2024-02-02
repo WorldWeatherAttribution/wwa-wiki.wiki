@@ -1,0 +1,12 @@
+## Notes on drought analysis
+
+* Start by considering both temperature/PET and precipitation, rather than jumping straight to SPI/SPEI - it's easier to communicate changes in precipitation than changes in SPI/SPEI
+
+* However, SPI and SPEI classifications are still useful tools for communicating the severity of droughts so these should be included in the final report
+
+* Different methods for calculating PET should always be compared to determine the most appropriate method (unless we've already done this for the area being studied)
+
+* If only one dataset provides all the variables required to compute the SPEI, consider including the different PET estimates in the analysis as extra 'observations' - then the observation 'representation error' (white bars) will characterise the uncertainty arising from the choice of method
+
+* Independent time series of SPEI are useful to validate our results and help to choose the most appropriate PET method
+
