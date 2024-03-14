@@ -2,7 +2,7 @@ These images show annual mean time series of selected indices across the AR6 reg
 
 <details>
 <summary>Africa tmax</summary>
-<img src="https://github.com/WorldWeatherAttribution/wwa-wiki/assets/8129087/bb85e956-19e5-4b16-af5f-566c8d6ba550" width="700">
+<img src="https://github.com/WorldWeatherAttribution/wwa-wiki/assets/8129087/3f5f6f51-367d-4ca8-9646-00225a87b4a1" width="700">
 </details>
 <details>
 <summary>Asia tmax</summary>
