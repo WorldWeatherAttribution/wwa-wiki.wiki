@@ -8,9 +8,11 @@ In many forested regions, the FWI is a useful indicator of weather-related fire 
 The FWI is ideally computed from observations of temperature, wind speed, humidity and 24-hour accumulated precipitation at local solar noon, but where local noon data is unavailable, a common approach is to linearly interpolate between the nearest available time steps. If necessary (as may be the case for climate models), the daily maximum temperature and daily minimum relative humidity can be used, along with mean wind speed and daily accumulated precipitation.
 
 
-To calculate the FWI, use the `xclim.indices.cffwis_indices` python package.
+To calculate the FWI, use the `xclim.indices.cffwis_indices` python package.  
+The DSR is calculated from the daily FWI as $0.0272 FWI ^{1.77}$.
 
-The DSR is calculated from the daily FWI as 0.0272 _FWI_<sup>1.77</sup>.
+The FWI is usually used for shorter-duration risk, and annual maximum FWI is typically well modelled by a GEV that shifts with GMST.  
+Accumulated DSR is often skewed but can usually be transformed to approximate normality by taking logDSR, which shifts with GMST. The resulting absolute changes in logDSR intensity $\Delta_I$ can be converted to relative changes in DSR intensity by taking $100(exp^{\Delta_I} - 1)$.
 
 &nbsp;  
 
