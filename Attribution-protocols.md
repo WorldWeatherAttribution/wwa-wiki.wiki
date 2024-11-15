@@ -18,4 +18,4 @@ The protocol used to produce WWA rapid studies is laid out in [Philip et al. (20
 
 # Other useful references
 
-* [[Including multiple covariates]]
+* [Including multiple covariates](https://github.com/WorldWeatherAttribution/wwa-wiki/wiki/Covariates)
