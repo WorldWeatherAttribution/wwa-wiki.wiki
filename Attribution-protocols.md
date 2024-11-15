@@ -8,3 +8,14 @@ The protocol used to produce WWA rapid studies is laid out in [Philip et al. (20
 # Guidelines for studying particular hazards
 
 * [[Drought]]
+
+* [[Fire weather]]
+
+* [[Hurricanes]]
+
+* [[Heat index]]
+
+
+# Other useful references
+
+* [[Including multiple covariates]]
