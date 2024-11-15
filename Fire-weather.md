@@ -1,0 +1,19 @@
+There are several indices available to characterise weather-related fire risk, and the most appropriate will depend on the region being studied. We strongly recommend consulting a local fire weather expert to understand the most relevant metric for the study region.
+
+### Fire weather index (FWI) & daily severity rating (DSR)
+In many forested regions, the FWI is a useful indicator of weather-related fire risk, taking into account daily precipitation and noon temperature, relative humidity and wind speed over the preceding days, weeks and months. The FWI is designed to reflect the immediate expected radiative power if ignition were to occur, but is not designed to represent longer-term risks. Instead, when looking at weather-related fire risk over periods of more than a few days, we use the daily severity rating (DSR), a power function of the FWI that provides larger weight to higher values than lower ones, and can be accumulated over weeks or months to reflect the longer-term hazard.
+
+The FWI is ideally computed from observations of temperature, wind speed, humidity and 24-hour accumulated precipitation at local solar noon, but where local noon data is unavailable, a common approach is to linearly interpolate between the nearest available time steps. If necessary (as may be the case for climate models), the daily maximum temperature and daily minimum relative humidity can be used, along with mean wind speed and daily accumulated precipitation.
+
+
+To calculate the FWI, use the `xclim.indices.cffwis_indices` python package.
+
+The DSR is calculated from the daily FWI as 0.0272 _FWI_<sup>1.77</sup>.
+
+&nbsp;  
+
+### Vapour-pressure deficit (VPD)
+
+&nbsp;  
+
+### Hot-dry-windy index (HDWI)
