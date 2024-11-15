@@ -6,7 +6,7 @@
 &nbsp;  
 
 * Training materials
-     * [Accessing data via the Climate Explorer](training_climexp_Accessing-and-downloading-data.pdf)
+     * [[Accessing data via the Climate Explorer]]
      * [[Uploading to Climate Explorer]]
 
 &nbsp;  
