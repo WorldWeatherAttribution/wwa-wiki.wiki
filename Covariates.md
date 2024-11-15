@@ -1,0 +1,3 @@
+## Detrended Niño3.4 index
+
+The Niño3.4 index is defined as the mean sea surface temperature (SST) anomaly from 5S-5N, 120W-170W. To remove the trend induced by global warming, we subtract the mean tropical SST anomaly from 20S-20N, following [van Oldenborgh et al. (2021)](https://iopscience.iop.org/article/10.1088/1748-9326/abe9ed). We're interested in how the index co-varies with our main time series rather than using fixed thresholds to identify El Niño or La Niña events, so the individual calendar months are not renormalised to have the same variances as the standard Niño3.4 index.
