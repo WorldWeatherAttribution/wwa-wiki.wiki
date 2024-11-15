@@ -1,0 +1,1 @@
+## Notes on attributing changes in the heat index
