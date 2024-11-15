@@ -1,11 +1,11 @@
 * Attribution information
-     * [[Attribution protocols for different hazards]]
+     * [[Attribution protocols]]
      * [[Data sources]]
      * [[Covariates]]
-     * [[Preparing time series for Climate Explorer]]
 
 * Training materials
      * [[Accessing data via the Climate Explorer]]
+     * [[Uploading to Climate Explorer]]
 
 * Supporting information
      * [[Regional performance of gridded data products]]
