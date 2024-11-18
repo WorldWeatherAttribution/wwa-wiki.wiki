@@ -5,7 +5,7 @@
 &nbsp;
 
 ### [[Training materials]]
-* [[Accessing data via the Climate Explorer]]
+* [Accessing data via the Climate Explorer](https://drive.google.com/file/d/1MlYFaeDwdA5YyVlD9AxTqsZfBGBbzmoa/view?usp=sharing)
 * [[Uploading to Climate Explorer]]  
 &nbsp;
 
