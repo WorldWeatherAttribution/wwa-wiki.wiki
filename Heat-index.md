@@ -14,3 +14,13 @@ where $T$ is the daily maximum temperature **in °F** and $R$ is the daily mean 
 
 The NOAA Weather Prediction Center uses a [modified version](https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml) of  (1) in their outlook, by making adjustments for extreme temperature and relative humidity conditions that are outside of the range of data considered by Steadman ([1979](https://www.jstor.org/stable/26179216?seq=12)) as follows:
 
+$$
+HI = \left\lbrace \begin{matrix}
+HI - A_1 & \text{if }R < 13 &\text{ and }& 80 < T < 112
+\\
+HI + A_2 & \text{if }R > 85 &\text{ and }& 80 < T < 87
+\\
+HI & \text{otherwise}
+\end{matrix}\right.
+$$
+
