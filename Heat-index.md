@@ -9,7 +9,7 @@ $$
 0.00122874 {T} ^ {2} R +0.00085282T {R} ^ {2} -0.00000199 {T} ^ {2} {R} ^ {2}}
 $$
 
-where $T$ is the daily maximum temperature $\color{red}\text{in }^\circ F$ and $R$ is the daily mean relative humidity, expressed as a percentage from 0 to 100. The heat index has units of $\color{red}^\circF$.
+where $T$ is the daily maximum temperature $\color{red}\text{in }^\circ F$ and $R$ is the daily mean relative humidity, expressed as a percentage from 0 to 100. The heat index has units of $\color{red}^\circ F$.
 
 The NOAA Weather Prediction Center uses a [modified version](https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml) of this equation in their outlook, by making adjustments for extreme temperature and relative humidity conditions that are outside of the range of data considered by Steadman ([1979](https://www.jstor.org/stable/26179216?seq=12)) as follows:
 
