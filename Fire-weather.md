@@ -9,7 +9,7 @@ The FWI is ideally computed from observations of temperature, wind speed, humidi
 
 
 To calculate the FWI, use the `xclim.indices.cffwis_indices` python package.  
-The DSR is calculated from the daily FWI as $0.0272 FWI ^{1.77}$.
+The DSR is calculated from the daily FWI as $0.0272 \times FWI ^{1.77}$.
 
 The FWI is usually used for shorter-duration risk, and annual maximum FWI is typically well modelled by a GEV that shifts with GMST.  
 Accumulated DSR is often skewed but can usually be transformed to approximate normality by taking logDSR, which shifts with GMST. The resulting absolute changes in logDSR intensity $\Delta_I$ can be converted to relative changes in DSR intensity by taking $100(e^{\Delta_I} - 1)$.
@@ -25,7 +25,7 @@ Strong winds during a wildfire can cause it to spread rapidly making it more dif
 
 Temperature and moisture jointly influence the evaporative potential of the atmosphere, affecting fuel consumption, fire intensity, and spread. This is captured using the vapour pressure deficit (VPD), which is a measure of evaporative potential of the atmosphere.
 
-- If relative humidity is available, the daily VPD is the maximum of the hourly VPD values $VPD_h$, calculated using hourly temperature $T_h$ and relative humidity $RH_h$ as
+- If relative humidity is available, the daily VPD is the maximum of the hourly VPD values $VPD_h$, calculated using hourly temperature $T_h$ (in C) and relative humidity $RH_h$ as
 
 $$VPD_h = \left(1-RH_h\right)\exp{\left(\frac{17.25 T_h}{243.04+T_h}\right)}$$
 
@@ -33,6 +33,6 @@ $$VPD_h = \left(1-RH_h\right)\exp{\left(\frac{17.25 T_h}{243.04+T_h}\right)}$$
 
 $$VPD_h = \exp{\left(\frac{17.25T_h}{243.04+T_h}\right)} - \exp{\left(\frac{17.25TD_h}{243.04+TD_h}\right)}$$
 
-- The HDWI is then calculated as $U \times VPD$ where $U$ is the daily maximum of the hourly sustained wind speeds, and $VPD$ is the daily maximum of the hourly vapour pressure deficit.
+- The HDWI is then calculated as $U_{max} \times VPD_{max}$ where $U_{max}$ is the daily maximum of the hourly sustained wind speeds, and $VPD_{max}$ is the daily maximum of the hourly vapour pressure deficit.
 
 HDWI was used to characterise the fire weather conditions in the [WWA rapid study on the wildfires that impacted Chile in February 2024](https://www.worldweatherattribution.org/despite-known-coastal-cooling-trend-risk-of-deadly-wildfires-in-central-chile-increasing-with-changing-land-management-in-a-warming-climate/).
