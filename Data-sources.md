@@ -13,7 +13,7 @@ For some of these datasets, near-real-time updates are available: scroll down to
 ## Reanalysis (multiple variables)
 | Dataset | Temporal res | Spatial res | Temporal  Domain|  Spatial Domain | Updated | Notes |
 |---|---|---|---|---|---|---|
-|[E-Obs](https://www.ecad.eu/download/ensembles/download.php#datafiles)*|hourly|0.25|1950-now|Europe|?daily||
+|[E-Obs](https://surfobs.climate.copernicus.eu/dataaccess/access_eobs.php)*|daily|0.1|1950-now|Europe (25N-71.5N, 25W-45E)|monthly||
 |[ERA5](https://cds.climate.copernicus.eu/cdsapp#!/dataset/reanalysis-era5-single-levels?tab=form)*|daily|0.25|1940-now|global|daily, ~5 day latency||
 |[MSWX](https://www.gloh2o.org/mswx/) | daily/3hrly | 0.01 | 1979-now | global | NRT (3-hourly) | Download via rclone; compatible with MSWEP |
 
