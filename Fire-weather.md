@@ -19,7 +19,7 @@ Accumulated DSR is often skewed but can usually be transformed to approximate no
 ***
 ### Hot-dry-windy index (HDWI) & vapour-pressure deficit (VPD)
 
-The Hot-Dry-Windy Index ([HDWI](https://hdwindex.fs2c.usda.gov/abouthdw.html); [Srock et al., 2018](https://www.mdpi.com/2073-4433/9/7/279) is a fire weather metric designed for identifying days with weather conditions that make it difficult to control the spread of a wildfire. This index is based on a physical understanding of how fire interacts with the atmosphere, primarily through wind, temperature, and moisture.  
+The Hot-Dry-Windy Index ([HDWI](https://hdwindex.fs2c.usda.gov/abouthdw.html); [Srock et al., 2018](https://www.mdpi.com/2073-4433/9/7/279)) is a fire weather metric designed for identifying days with weather conditions that make it difficult to control the spread of a wildfire. This index is based on a physical understanding of how fire interacts with the atmosphere, primarily through wind, temperature, and moisture.  
 
 Strong winds during a wildfire can cause it to spread rapidly making it more difficult to contain or control. The HDWI incorporates wind speeds, recognizing its critical role in wildfire management. Although shifts in wind direction also influence fire behaviour, they are deemed as less impactful and are therefore excluded from the formulation.  
 
