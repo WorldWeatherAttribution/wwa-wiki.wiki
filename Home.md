@@ -10,5 +10,5 @@ Here you can find information on how to carry about attribution using the WWA me
 ### Useful resources:
 
 * Lists of freely available [[observational datasets | Data sources]]
-* Details of commonly used [[covariates | Covariates]]
+* Details of commonly used covariates: [[ENSO | ENSO]]
 
