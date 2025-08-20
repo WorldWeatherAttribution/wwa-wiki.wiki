@@ -5,4 +5,4 @@
 
 - save data to your scratch area eg. if your user ID is b123456, save to `/scratch/b/b123456/`
 
-- to extract data, `sftp b123456@levante.dkrz.de`
+- to extract data, `sftp b123456@levante.dkrz.de` (no keys needed)
