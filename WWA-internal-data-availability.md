@@ -22,3 +22,15 @@ ESGF climate model data can also be downloaded relatively quickly to the RDS usi
 # Available at IPSL
 
 CMIP5, CMIP6 and CORDEX daily model output for key variables is available from IPSL's ESGF node (via Izidine,  or contact Robert for access issues)
+
+
+
+
+
+&nbsp;  
+
+# Available at DKRZ
+
+CMIP5, CMIP6 and CORDEX daily model output for key variables is available from DKRZ's ESGF node, along with ERA5 and ERA5land data for many variables at both hourly and daily resolution. 
+
+[[How to set up a DKRZ account]]
