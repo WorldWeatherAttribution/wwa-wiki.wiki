@@ -10,4 +10,4 @@ During the attribution step, the detrended Niño3.4 index derived from the clima
 
 ### Evaluating climate models
 
-When the statistical model used in the attribution step includes ENSO, we evaluate the climate models for both the variance of the (unstandardised) detrended Niño3.4 index and the correlation between the detrended Niño3.4 index and the hazard index. Uncertainties are obtained by bootstrapping and the range of variances and correlations is compared to the range in the observed data, as for the other model parameters.
+When the statistical model used in the attribution step includes ENSO, we evaluate the climate models for how well they capture the correlation between the detrended Niño3.4 index and the hazard index. Uncertainties are obtained by bootstrapping and the range of variances and correlations is compared to the range in the observed data, as for the other model parameters.
