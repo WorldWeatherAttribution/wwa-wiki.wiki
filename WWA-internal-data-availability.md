@@ -45,4 +45,4 @@ CMIP5, CMIP6 and CORDEX daily model output for key variables is available from D
 
 HighResMIP daily model output for key variables is available from JASMIN, the UK Met Office's collaborative data analysis environment. 
 
-[[[How to set up a JASMIN account](https://accounts.jasmin.ac.uk/)]]
+[How to set up a JASMIN account](https://accounts.jasmin.ac.uk/)
