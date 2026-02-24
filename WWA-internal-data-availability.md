@@ -34,3 +34,15 @@ CMIP5, CMIP6 and CORDEX daily model output for key variables is available from I
 CMIP5, CMIP6 and CORDEX daily model output for key variables is available from DKRZ's ESGF node, along with ERA5 and ERA5land data for many variables at both hourly and daily resolution. 
 
 [[How to set up a DKRZ account]]
+
+
+
+
+
+&nbsp;  
+
+# Available on JASMIN
+
+HighResMIP daily model output for key variables is available from JASMIN, the UK Met Office's collaborative data analysis environment. 
+
+[[[How to set up a JASMIN account](https://accounts.jasmin.ac.uk/)]]
